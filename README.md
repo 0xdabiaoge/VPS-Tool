@@ -1,3 +1,9 @@
+**BBR**
+```
+URL="https://raw.githubusercontent.com/0xdabiaoge/VPS-Tool/main/BBR.sh"; if command -v curl >/dev/null 2>&1; then curl -fsSL "$URL" -o BBR.sh; elif command -v wget >/dev/null 2>&1; then wget -qO BBR.sh "$URL"; else echo "请先安装 curl 或 wget"; fi && [ -s BBR.sh ] && bash BBR.sh
+```
+
+
 **自定义带宽刷流，快捷命令：sl**
 ```
 (curl -LfsS https://raw.githubusercontent.com/0xdabiaoge/VPS-Tool/main/vps_flow.sh -o /usr/local/bin/sl || wget -q https://raw.githubusercontent.com/0xdabiaoge/VPS-Tool/main/vps_flow.sh -o /usr/local/bin/sl) && chmod +x /usr/local/bin/sl && sl
